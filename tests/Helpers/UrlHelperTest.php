@@ -18,12 +18,12 @@ class UrlHelperTest extends AbstractTestCase
         $processedUrl = UrlHelper::append($url, [
             'action' => 'undefined',
             'multiple' => [
-                2
+                2,
             ],
         ]);
         $this->assertEquals(
             'https://horatius.pro/abc/c?route=1&multiple%5B0%5D=2&action=undefined',
-            $processedUrl
+            $processedUrl,
         );
 
         $url = "//google.com";
@@ -32,7 +32,7 @@ class UrlHelperTest extends AbstractTestCase
         ]);
         $this->assertEquals(
             "http://google.com?a=b",
-            $processedUrl
+            $processedUrl,
         );
     }
 }

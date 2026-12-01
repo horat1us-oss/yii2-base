@@ -10,3 +10,5 @@
 /README.md export-ignore
 /docs export-ignore
 /phpunit.xml export-ignore
+/.php-cs-fixer.dist.php export-ignore
+/codecov.yml export-ignore

@@ -9,10 +9,10 @@
     "horat1us/yii2-validation-exception": "^1.0"
   },
   "require-dev": {
-    "squizlabs/php_codesniffer": "^4.0",
-    "phpunit/phpunit": "^13.4",
+    "fakerphp/faker": "^1.24",
+    "friendsofphp/php-cs-fixer": "^3.95",
     "horat1us/yii2-asset-free": "^1.0.1",
-    "fakerphp/faker": "^1.24"
+    "phpunit/phpunit": "^13.4"
   },
   "keywords": [
     "yii2",
@@ -40,6 +40,7 @@
   },
   "config": {
     "process-timeout": 1800,
+    "sort-packages": true,
     "platform": {
       "php": "8.4.1"
     },
@@ -48,8 +49,9 @@
     }
   },
   "scripts": {
-    "lint": "./vendor/bin/phpcs --standard=PSR12 ./src ./tests",
-    "phpcbf": "./vendor/bin/phpcbf --standard=PSR12 ./src ./tests",
-    "test": "./vendor/bin/phpunit"
+    "lint": "./vendor/bin/php-cs-fixer check --diff",
+    "fix": "./vendor/bin/php-cs-fixer fix",
+    "test": "./vendor/bin/phpunit",
+    "cover": "./vendor/bin/phpunit --coverage-clover=coverage.xml"
   }
 }

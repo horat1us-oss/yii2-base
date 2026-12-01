@@ -60,7 +60,7 @@ class QueryHelperTest extends TestCase
                 $condition => $statement,
             ],
             '',
-            $else
+            $else,
         );
 
         $this->assertEquals("CASE  WHEN {$condition} THEN {$statement} ELSE {$else} END", $expression);
@@ -74,9 +74,9 @@ class QueryHelperTest extends TestCase
 
         $expression = QueryHelper::caseWhen(
             [
-                $condition => $statement
+                $condition => $statement,
             ],
-            $value
+            $value,
         );
 
         $this->assertEquals("CASE {$value} WHEN {$condition} THEN {$statement} END", $expression);

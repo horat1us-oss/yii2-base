@@ -40,6 +40,6 @@ class AttributesFilterHelperTest extends TestCase
         $output = AttributesFilterHelper::apply($attributes, $filters);
         $this->assertArrayHasKey(static::ATTRIBUTE, $output);
         $this->assertTrue($initialValue !== $output[static::ATTRIBUTE]);
-        $this->assertTrue((int)$initialValue === $output[static::ATTRIBUTE]);
+        $this->assertTrue((int) $initialValue === $output[static::ATTRIBUTE]);
     }
 }
