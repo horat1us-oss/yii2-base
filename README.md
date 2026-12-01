@@ -1,12 +1,11 @@
 # Yii2 Base
-Some extensions for Yii2 Framework
 
-[![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-base/v/stable)](https://packagist.org/packages/horat1us/yii2-base)
+[![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-base/version)](https://packagist.org/packages/horat1us/yii2-base)
 [![Total Downloads](https://poser.pugx.org/horat1us/yii2-base/downloads)](https://packagist.org/packages/horat1us/yii2-base)
+[![Test & Lint](https://github.com/horat1us-oss/yii2-base/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-base/actions/workflows/php.yml)
+[![codecov](https://codecov.io/gh/horat1us-oss/yii2-base/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us-oss/yii2-base)
 
-[![PHP Tests](https://github.com/horat1us-oss/yii2-base/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-base/actions/workflows/php.yml)
-[![codecov](https://codecov.io/gh/horat1us/yii2-base/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us/yii2-base)
-[![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/Horat1us/yii2-base/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/Horat1us/yii2-base/?branch=master)
+Some extensions for Yii2 Framework
 
 Compatibility: tested on PHP 8.4, PHP 8.5
 
