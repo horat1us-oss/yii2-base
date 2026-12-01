@@ -51,9 +51,9 @@ class FlexibleTimestampBehavior extends Behavior
                     },
                     '/^\d+$/' => function ($match) use (&$date) {
                         $date = Carbon::createFromTimestamp($match[0]);
-                    }
+                    },
                 ],
-                $value
+                $value,
             );
 
             if (!$date instanceof Carbon) {

@@ -71,7 +71,7 @@ class CompositeValidator extends Validator
             return Validator::createValidator($rule[1], $model, $this->attributes, array_slice($rule, 2));
         } else {
             throw new base\InvalidConfigException(
-                'Invalid validation rule: a rule must be an array specifying validator type.'
+                'Invalid validation rule: a rule must be an array specifying validator type.',
             );
         }
     }
@@ -97,7 +97,7 @@ class CompositeValidator extends Validator
                         $validator,
                         $originalErrors,
                         $value,
-                        "{$current[0]}.{$i}{$current[1]}"
+                        "{$current[0]}.{$i}{$current[1]}",
                     );
                 }
             }
@@ -135,7 +135,7 @@ class CompositeValidator extends Validator
         foreach ($this->rules as $index => $rule) {
             $validator = $this->getValidator($index, $model);
             $originalErrors = $model->getErrors($attribute);
-            $targets = (array)$rule[0];
+            $targets = (array) $rule[0];
             foreach ($targets as $target) {
                 $this->validateInternal(
                     $model,
@@ -143,7 +143,7 @@ class CompositeValidator extends Validator
                     $validator,
                     $originalErrors,
                     $value,
-                    $target
+                    $target,
                 );
             }
             $model->$attribute = $value;
@@ -158,7 +158,7 @@ class CompositeValidator extends Validator
     {
         foreach ($this->rules as $index => $rule) {
             $validator = $this->getValidator($index);
-            $targets = (array)$rule[0];
+            $targets = (array) $rule[0];
             foreach ($targets as $target) {
                 $v = ArrayHelper::getValue($value, $target);
                 if ($validator->skipOnEmpty && $validator->isEmpty($v)) {

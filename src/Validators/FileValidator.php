@@ -46,7 +46,7 @@ class FileValidator extends \yii\validators\FileValidator
      */
     public function filterFiles(Model $model, string $attribute)
     {
-        return $model->{$attribute} = array_values(array_filter((array)$model->{$attribute}, function ($file) {
+        return $model->{$attribute} = array_values(array_filter((array) $model->{$attribute}, function ($file) {
             return $file instanceof UploadedFile && $file->error != UPLOAD_ERR_NO_FILE;
         }));
     }
@@ -119,7 +119,7 @@ class FileValidator extends \yii\validators\FileValidator
                 }
                 return true;
             },
-            true
+            true,
         );
     }
 }

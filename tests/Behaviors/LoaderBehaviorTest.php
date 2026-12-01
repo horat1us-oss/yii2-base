@@ -26,8 +26,7 @@ class LoaderBehaviorTest extends AbstractTestCase
     {
         parent::setUp();
 
-        $this->owner = new class extends Component
-        {
+        $this->owner = new class extends Component {
             /** @var ActiveRecord */
             public $dependency;
         };

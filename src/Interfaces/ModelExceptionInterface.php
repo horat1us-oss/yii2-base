@@ -10,6 +10,4 @@ use Horat1us\Yii\Validation;
  * @deprecated
  * @see Validation\Failure
  */
-interface ModelExceptionInterface extends Validation\Failure
-{
-}
+interface ModelExceptionInterface extends Validation\Failure {}

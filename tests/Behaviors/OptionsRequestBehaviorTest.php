@@ -20,22 +20,20 @@ class OptionsRequestBehaviorTest extends AbstractTestCase
     {
         parent::setUp();
         $this->behavior = new OptionsRequestBehavior([
-            'request' => new class extends web\Request
-            {
+            'request' => new class extends web\Request {
                 public function setMethod(string $method): void
                 {
                     $this->method = $method;
                 }
             },
-            'response' => new class extends web\Response
-            {
+            'response' => new class extends web\Response {
                 public $triggered = false;
 
                 public function send(): void
                 {
                     $this->triggered = true;
                 }
-            }
+            },
         ]);
     }
 

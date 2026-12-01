@@ -20,7 +20,7 @@ class ExtractExceptionTest extends AbstractTestCase
         $this->assertEquals(base\Model::class, $exception->getTargetClass());
         $this->assertEquals(
             'yii\\base\\Behavior can be applied only to yii\\base\\Model',
-            $exception->getMessage()
+            $exception->getMessage(),
         );
     }
 }

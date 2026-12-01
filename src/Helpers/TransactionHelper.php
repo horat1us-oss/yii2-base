@@ -47,7 +47,7 @@ class TransactionHelper
             function ($item) use ($closure, $args) {
                 return static::within($closure, $item, ...$args);
             },
-            $array
+            $array,
         );
     }
 }

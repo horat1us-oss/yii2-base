@@ -38,13 +38,13 @@ class BooleanBehavior extends Behavior
      */
     public function process()
     {
-        foreach ((array)$this->attributes as $attribute) {
+        foreach ((array) $this->attributes as $attribute) {
             if (is_null($this->owner->{$attribute})) {
                 continue;
             }
 
             $this->owner->{$attribute} = $this->makeReturnValue(
-                $this->map($this->owner->{$attribute})
+                $this->map($this->owner->{$attribute}),
             );
         }
     }
@@ -56,7 +56,7 @@ class BooleanBehavior extends Behavior
     protected function map($value)
     {
         if (is_numeric($value)) {
-            return (bool)$value;
+            return (bool) $value;
         }
 
         if (is_string($value)) {
@@ -80,6 +80,6 @@ class BooleanBehavior extends Behavior
         if (!in_array($this->returnType, [static::RETURN_TYPE_BOOL, static::RETURN_TYPE_INT,])) {
             throw new InvalidConfigException("Invalid return type {$this->returnType}");
         }
-        return $this->returnType === static::RETURN_TYPE_BOOL ? $value : (int)$value;
+        return $this->returnType === static::RETURN_TYPE_BOOL ? $value : (int) $value;
     }
 }

@@ -11,6 +11,4 @@ use Horat1us\Yii\Validation;
  * @deprecated
  * @see Validation\Exception
  */
-class ModelException extends Validation\Exception implements ModelExceptionInterface
-{
-}
+class ModelException extends Validation\Exception implements ModelExceptionInterface {}

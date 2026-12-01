@@ -12,7 +12,7 @@ trait BootstrapMigrations
 {
     protected function appendMigrations(
         console\Application $application,
-        string $migrationNamespace
+        string $migrationNamespace,
     ): void {
         if (!array_key_exists('migrate', $application->controllerMap)) {
             $application->controllerMap['migrate'] = [
